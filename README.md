@@ -2,9 +2,9 @@
 
 Marketing Studio, Türkçe bir dijital pazarlama planlama prototipidir. Marka yolculuğu; Marka Stratejisi, Performans Pazarlaması, Sosyal Medya Yönetimi, SEO/SEM/GEO, Kreatif & İçerik, Yapay Zekâ Pazarlaması, Veri & Analitik, CRM & E-posta, Büyüme Pazarlaması ve Web & Dijital Deneyim olmak üzere 10 çalışma alanından oluşur.
 
-## Öğretmenin bilgisayarında çalıştırma
+## Projeyi çalıştırma
 
-Projeyi ZIP olarak indirin veya GitHub deposunu klonlayın. Node.js, npm ya da ek paket kurmanız gerekmez; proje statik HTML, CSS ve JavaScript dosyalarından oluşur. Python 3 yüklü olmalıdır.
+Projeyi ZIP olarak indirin veya GitHub deposunu klonlayın. Node.js, npm ya da ek paket kurmanız gerekmez; proje statik HTML, CSS ve JavaScript dosyalarından oluşur. Yerel sunucu için Python 3 gerekir.
 
 1. Terminal/Komut İstemi'nde `index.html` dosyasının bulunduğu `marketing-studio` klasörüne geçin.
 2. Şu komutu çalıştırın:
