@@ -1,0 +1,797 @@
+{
+  "format": "marketing-studio-public-example",
+  "version": 1,
+  "project": {
+    "name": "GREEN FORM",
+    "type": "Örnek Proje",
+    "subtitle": "360° Dijital Pazarlama Stratejisi",
+    "sector": "Moda ve hazır giyim",
+    "slogan": "Designed for everyday.",
+    "fictional": true,
+    "readOnly": true,
+    "progress": {
+      "completed": 10,
+      "total": 10
+    }
+  },
+  "brand": {
+    "brandName": "GREEN FORM",
+    "sector": "Moda ve hazır giyim",
+    "foundingYear": "2026",
+    "headquarters": "İstanbul, Türkiye",
+    "businessModel": "B2C",
+    "targetMarket": "Türkiye",
+    "website": "",
+    "productsServices": "Kadın ve erkek denim koleksiyonları, jean, denim ceket, tişört, sweatshirt, gömlek, çanta, şapka ve günlük giyim aksesuarları.",
+    "story": "GREEN FORM, modern şehir yaşamından ilham alan, zamansız tasarımları konfor ve işlevsellikle buluşturan ulaşılabilir premium bir moda ve yaşam tarzı markası konseptidir. Denim, günlük giyim ve aksesuar koleksiyonlarıyla tüketicilerin kendi tarzlarını özgürce ifade etmelerini hedefler. Doğrudan tüketiciye ulaşan e-ticaret odaklı bir iş modeli benimser.",
+    "projectGoal": "GREEN FORM markasının Türkiye pazarına girişini destekleyecek 90 günlük, veri odaklı ve bütüncül bir dijital pazarlama stratejisi oluşturmak. Marka bilinirliği, müşteri kazanımı, e-ticaret satışları ve müşteri sadakati için sürdürülebilir bir büyüme planı geliştirmek."
+  },
+  "services": [
+    {
+      "stage": 1,
+      "name": "Marka Stratejisi",
+      "content": {
+        "mission": "Modern tasarımı, konforu ve işlevselliği bir araya getirerek kadın ve erkek tüketicilere ulaşılabilir premium giyim deneyimi sunmak.",
+        "vision": "Türkiye'de zamansız moda anlayışıyla tanınan, tercih edilen ve uluslararası pazarlara açılmayı hedefleyen güçlü bir yaşam tarzı markası olmak.",
+        "values": "Sadelik, özgünlük, kalite, konfor, kapsayıcılık ve şeffaflık.",
+        "story": "GREEN FORM, modern şehir yaşamından ilham alan, zamansız tasarımları konfor ve işlevsellikle buluşturan ulaşılabilir premium bir moda ve yaşam tarzı markası konseptidir. Denim, günlük giyim ve aksesuar koleksiyonlarıyla tüketicilerin kendi tarzlarını özgürce ifade etmelerini hedefler. Doğrudan tüketiciye ulaşan e-ticaret odaklı bir iş modeli benimser.",
+        "sector": "Moda ve hazır giyim",
+        "targetMarket": "Türkiye",
+        "trends": "Kapsül gardırop, rahat kesim denim, wide leg ve straight fit jean modelleri, sessiz lüks, zamansız minimalizm, cinsiyetsiz moda, sosyal ticaret, kısa video içerikleri ve kullanıcı üretimli içerikler (UGC). GREEN FORM, bu eğilimleri zamansız ürün koleksiyonları, kombin önerileri ve özgün dijital pazarlama kampanyalarıyla değerlendirmeyi hedeflemektedir.",
+        "marketOpportunities": "Geniş e-ticaret pazarı, sosyal medya üzerinden ürün keşfi, doğrudan tüketiciye satış, kişiselleştirilmiş müşteri deneyimi ve denim odaklı marka uzmanlaşması.",
+        "marketRisks": "Yoğun rekabet, fiyat hassasiyeti, reklam maliyetleri, marka bilinirliğinin düşük olması, beden kaynaklı iadeler, stok yönetimi ve ekonomik dalgalanmalar.",
+        "strategicInsights": "GREEN FORM, denim uzmanlığını minimalist tasarım anlayışıyla birleştiren, modern şehir yaşamına uygun kapsül koleksiyonlar ve kişiselleştirilmiş alışveriş deneyimi sunmayı hedefleyen bir marka olarak konumlandırılacaktır.",
+        "demographics": "18–35 yaş aralığında, kadın ve erkek, orta ve orta-üst gelir grubunda yer alan üniversite öğrencileri ve genç profesyoneller. Türkiye genelinde; öncelikli olarak İstanbul, Ankara, İzmir, Antalya ve Bursa.",
+        "customerNeeds": "Günlük yaşamda farklı ortamlarda kullanılabilen, rahat, kaliteli, zamansız ve kolay kombinlenebilir giyim ürünleri. Güvenilir beden rehberi ve kolay alışveriş deneyimi.",
+        "purchaseBehavior": "Online ürün araştırması, fiyat karşılaştırması, müşteri yorumlarını inceleme, sosyal medya üzerinden ürün keşfetme ve kampanyaları takip etme.",
+        "customerProfile": "Modern şehir yaşamına uyum sağlayan, kişisel stilini önemseyen, zamansız ve minimalist tasarımları tercih eden, kalite ile ulaşılabilir fiyat arasında denge arayan dijital alışveriş odaklı tüketici.",
+        "personaBasis": "hypothesis",
+        "swotStrengths": "• Tutarlı, modern ve minimalist marka kimliği.\n• Denim ve zamansız kapsül koleksiyonlara odaklanan ürün stratejisi.\n• Ulaşılabilir premium konumlandırma hedefi.\n• Doğrudan tüketiciye ulaşmayı amaçlayan e-ticaret iş modeli.\n• Farklı müşteri segmentlerine yönelik kişiselleştirilmiş pazarlama yaklaşımı.\n• Dijital kanallara uyumlu yaratıcı marka konsepti.",
+        "swotWeaknesses": "• Yeni marka olması nedeniyle düşük marka bilinirliği.\n• Mevcut müşteri tabanı ve sadakat geçmişinin bulunmaması.\n• Gerçek satış ve kampanya performansı verilerinin bulunmaması.\n• Ürün kalitesi ve fiyatlandırmanın henüz tüketiciler tarafından doğrulanmamış olması.\n• Üretim, tedarik ve lojistik kapasitesinin henüz netleşmemesi.\n• Hedef kitle hipotezlerinin müşteri araştırmalarıyla doğrulanmamış olması.",
+        "swotOpportunities": "• E-ticaret üzerinden geniş tüketici kitlelerine ulaşma potansiyeli.\n• Instagram ve TikTok üzerinden ürün keşfi ve marka bilinirliği oluşturma.\n• Minimalist moda ve kapsül gardırop yaklaşımına yönelik talebi değerlendirme.\n• Mikro influencer ve içerik üreticileriyle iş birlikleri.\n• Kişiselleştirilmiş kombin ve ürün önerileriyle farklılaşma.\n• Türkiye pazarından uluslararası pazarlara açılma potansiyeli.",
+        "swotThreats": "• Mavi, Levi's, Zara ve Koton gibi güçlü markalarla rekabet.\n• Rakiplerin indirim ve kampanya stratejileri.\n• Dijital reklam ve müşteri edinme maliyetlerinin yükselme riski.\n• Enflasyon, döviz kuru ve üretim maliyetlerindeki dalgalanmalar.\n• Tüketicilerin fiyat hassasiyeti.\n• Beden uyumsuzluğundan kaynaklanabilecek iadeler ve stok yönetimi riskleri.",
+        "positionAudience": "18–35 yaş aralığında, şehirli, kişisel stiline önem veren, kalite, konfor ve ulaşılabilir fiyat arasında denge arayan kadın ve erkek tüketiciler.",
+        "valueProposition": "Modern tasarım, günlük konfor ve ulaşılabilir premium kaliteyi bir araya getiren, farklı yaşam alanlarına uyum sağlayan zamansız giyim koleksiyonları.",
+        "differentiation": "Denim uzmanlığı geliştirme hedefi, tutarlı minimalist marka kimliği, seçili kapsül koleksiyonlar, kişiselleştirilmiş kombin önerileri ve doğrudan tüketiciye yönelik dijital alışveriş deneyimi.",
+        "marketPosition": "GREEN FORM, modern şehir yaşamına yönelik zamansız denim ve günlük giyim koleksiyonları sunmayı hedefleyen, minimalist tasarım anlayışını konfor ve ulaşılabilir premium fiyatlandırmayla birleştiren bir moda ve yaşam tarzı markasıdır.",
+        "brandPersonality": "Modern, minimalist, özgüvenli, samimi, yaratıcı, doğal ve zamansız.",
+        "communicationStyle": "Sade, samimi, ilham verici ve özgüvenli bir iletişim dili. Tüketicilere kendilerini özgürce ifade edebilecekleri bir yaşam tarzı sunmayı hedefleyen, satış baskısı oluşturmayan, anlaşılır ve güven veren bir yaklaşım.",
+        "visualPreferences": "Modern Doğal Minimalizm tasarım konsepti. Orman yeşili (#234536), adaçayı yeşili (#879477), sıcak krem (#F3F1E8), kum beji (#C5B49D) ve antrasit (#242424) renk paleti. Minimalist tipografik logo, Manrope ve Inter yazı tipleri. Doğal ışık, modern şehir mimarisi, denim dokuları, geniş boşluklar ve sade kompozisyonlar.",
+        "plan30": "• Marka kimliği ve görsel tasarım kılavuzunu tamamla.\n• Denim, Essentials ve Accessories koleksiyonlarını planla.\n• Ürün, fiyat ve rakip araştırmalarını doğrula.\n• Hedef kitle ve müşteri persona hipotezlerini değerlendir.\n• E-ticaret sitesi ve sosyal medya hesaplarını hazırla.\n• SEO anahtar kelime stratejisini oluştur.\n• Lansman kampanyası ve içerik takvimini hazırla.\n• Reklam bütçesi ve başarı kriterlerini belirle.",
+        "plan60": "• GREEN FORM lansman kampanyasını başlat.\n• Instagram ve TikTok içeriklerini düzenli yayınla.\n• Meta Ads ve Google Ads kampanyalarını uygula.\n• Mikro influencer iş birliklerini başlat.\n• Kombin önerileri ve ürün tanıtım içerikleri oluştur.\n• E-posta pazarlaması ve müşteri karşılama akışını başlat.\n• Reklam görselleri ve mesajları için A/B testleri planla ve uygula.\n• Trafik, etkileşim, satış ve reklam performansını ölç.\n• Müşteri geri bildirimlerini değerlendir.",
+        "plan90": "• Kampanya ve kanal performanslarını karşılaştır.\n• Başarılı reklam ve içeriklerin bütçesini optimize et.\n• Düşük performanslı kampanyaları iyileştir.\n• Yeniden pazarlama kampanyaları oluştur.\n• Müşteri sadakati ve tekrar satın alma stratejilerini geliştir.\n• Ürün taleplerini, stokları ve iade nedenlerini değerlendir.\n• Web sitesi alışveriş deneyimini iyileştir.\n• Yeni koleksiyon ve büyüme fırsatlarını belirle.\n• 90 günlük performans raporunu ve sonraki dönem stratejisini hazırla.",
+        "competitors": [
+          {
+            "name": "MAVİ",
+            "website": "mavi.com",
+            "type": "Doğrudan rakip",
+            "audience": "Kaliteye, konfora, kişisel stile ve farklı jean kalıplarına önem veren kadın ve erkek tüketiciler.",
+            "products": "Jean, denim ceket, tişört, gömlek, sweatshirt, kazak, pantolon ve aksesuar.",
+            "prices": "İncelenen seçili jean modellerinde 899,99–2.499,99 TL. Tess: 1.699,99 TL; Tiya: 2.299,99 TL; Madrid: 2.499,99 TL. Kampanyalı fiyatlar dahil olup tüm koleksiyonu temsil etmez.",
+            "positioning": "Denim uzmanlığı, kalite, doğru fiyatlandırma ve Perfect Fit yaklaşımıyla orta-üst ve premium hazır giyim segmentleri arasında konumlanan global yaşam tarzı markası.",
+            "voice": "Modern, samimi, dinamik ve özgüvenli. Kişisel stil, konfor ve günlük yaşam odaklı iletişim.",
+            "channels": "E-ticaret, fiziksel mağazalar, toptan satış, sosyal medya, dijital reklamlar ve müşteri sadakat iletişimi.",
+            "strategy": "Denim uzmanlığını marka kimliğinin merkezine yerleştiren, farklı müşteri ihtiyaçlarına uygun jean kalıpları sunan ve fiziksel satış kanallarıyla online alışveriş deneyimini birleştiren pazarlama yaklaşımı.",
+            "strengths": "Köklü denim uzmanlığı, güçlü marka kimliği, farklı jean kalıpları, geniş ürün portföyü, uluslararası satış ağı ve çok kanallı perakende deneyimi.",
+            "weaknesses": "Doğrulanmış bir zayıflık tespit edilmemiştir. Fiyat hassasiyeti ve geniş koleksiyonların minimalist tüketici beklentilerine uyumu araştırılabilecek alanlardır.",
+            "opportunities": "GREEN FORM; seçili denim koleksiyonları, kapsül gardırop anlayışı, zamansız minimalizm, sade görsel kimlik ve kişiselleştirilmiş kombin önerileriyle farklılaşabilir.",
+            "sources": "https://www.mavicompany.com/tr/mavi/hakkimizda\nhttps://www.mavi.com/tum-urunler/jean/c/0?query=%3Arelevance%3AcategoryValue%3AJean%3AsubCategoryValue%3ATess%3AsubCategoryValue%3AMadrid%3AsubCategoryValue%3ATiya",
+            "researchDate": "2026-12-25"
+          },
+          {
+            "name": "Levi's",
+            "website": "https://www.levis.com.tr/",
+            "type": "Doğrudan rakip",
+            "audience": "Denim kalitesine, özgün stile, konfora ve zamansız tasarımlara önem veren kadın ve erkek tüketiciler.",
+            "products": "Jean pantolon, denim ceket, tişört, gömlek, sweatshirt, şort, etek ve aksesuar.",
+            "prices": "İncelenen seçili 501 jean modellerinde 2.699,90–5.499,90 TL. Premium fiyat segmenti. Fiyat aralığı tüm koleksiyonu temsil etmemektedir.",
+            "positioning": "Köklü denim mirasını modern tasarım ve kişisel ifade özgürlüğüyle birleştiren, global ve premium bir denim yaşam tarzı markası.",
+            "voice": "Özgün, özgüvenli, özgürlükçü, samimi ve zamansız. Bireyselliği ve kişisel tarzı ön plana çıkaran hikâye odaklı iletişim.",
+            "channels": "E-ticaret, fiziksel mağazalar, mobil uygulama, sosyal medya, marka iş birlikleri, kültürel etkinlikler, sadakat programı ve perakende ortaklıkları.",
+            "strategy": "İkonik denim ürünleri, marka mirası, kültürel iş birlikleri, ünlü isimlerle yürütülen kampanyalar, doğrudan tüketiciye satış ve kişiselleştirilmiş alışveriş deneyimi üzerine kurulu bütünleşik pazarlama stratejisi.",
+            "strengths": "Köklü marka geçmişi, global marka kimliği, denim uzmanlığı, ikonik ürün tasarımları, kültürel iş birlikleri ve gelişmiş çok kanallı satış stratejisi.",
+            "weaknesses": "İncelenen ürünlerdeki premium fiyat seviyesinin fiyat hassasiyeti yüksek tüketiciler için satın alma engeli oluşturma ihtimali. Bu değerlendirme stratejik bir varsayımdır.",
+            "opportunities": "GREEN FORM; ulaşılabilir premium fiyatlandırma, minimalist kapsül koleksiyonlar, modern şehir yaşamına uygun tasarımlar ve Türkiye pazarına özel marka iletişimiyle farklılaşabilir.",
+            "sources": "https://www.levistrauss.com/who-we-are/brands/levis/\nhttps://www.levis.com.tr/kadin-giyim/jean-pantolon/501\nhttps://www.levistrauss.com/2025/07/23/levis-europe-propels-brand/\nhttps://www.levistrauss.com/levis-history/",
+            "researchDate": "2026-12-25"
+          },
+          {
+            "name": "Koton",
+            "website": "https://www.koton.com/",
+            "type": "Dolaylı rakip",
+            "audience": "Güncel moda trendlerini takip eden, ürün çeşitliliğine ve ulaşılabilir fiyatlara önem veren kadın ve erkek tüketiciler. Marka ayrıca çocuk ve bebek segmentlerine hitap etmektedir.",
+            "products": "Jean, pantolon, tişört, gömlek, elbise, sweatshirt, ceket, triko, çocuk giyim ve aksesuar.",
+            "prices": "İncelenen seçili kadın jean modellerinde 599,99–2.599,99 TL. Kampanyalı fiyatlar dahildir. Bu aralık tüm koleksiyonu temsil etmemektedir.",
+            "positioning": "Güncel moda trendlerini geniş tüketici kitlelerine ulaştıran, ürün çeşitliliği ve ulaşılabilir moda anlayışıyla konumlanan uluslararası hazır giyim markası.",
+            "voice": "Dinamik, genç, samimi, trend odaklı ve satışa teşvik edici. Güncel koleksiyonlar, kombin önerileri ve kampanyalar ön plandadır.",
+            "channels": "Fiziksel mağazalar, e-ticaret, online pazaryerleri, sosyal medya ve dijital kampanyalar.",
+            "strategy": "Trend In Time yaklaşımıyla güncel moda trendlerini geniş koleksiyonlara dönüştürmek, farklı tüketici segmentlerine ulaşmak ve fiziksel mağazalarla dijital satış kanallarını birleştirmek.",
+            "strengths": "Geniş ürün çeşitliliği, uluslararası mağaza ağı, farklı tüketici segmentlerine erişim, trend odaklı tasarım yaklaşımı ve çok kanallı satış modeli.",
+            "weaknesses": "Geniş ürün portföyü ve trend odaklı konumlandırması nedeniyle belirli bir tasarım anlayışında uzmanlaşan markalara farklılaşma alanı bırakabilir. Bu değerlendirme stratejik bir varsayımdır.",
+            "opportunities": "GREEN FORM; geniş ve trend odaklı koleksiyonlar yerine zamansız denim tasarımları, sınırlı kapsül koleksiyonlar, tutarlı premium marka kimliği ve kişiselleştirilmiş alışveriş deneyimiyle farklılaşabilir.",
+            "sources": "https://www.koton.com/hakkimizdakiler\nhttps://www.koton.com/kadin-koton-jeans/\nhttps://www.koton.com/kadin-pantolon-kampanyali-urunler/?page=10\nhttps://www.koton.com/denim-tasli-pantolon-elbise-etek-ceket-kadin/",
+            "researchDate": "2026-12-25"
+          },
+          {
+            "name": "Zara",
+            "website": "https://www.zara.com/tr/",
+            "type": "Dolaylı rakip",
+            "audience": "Güncel moda trendlerini takip eden, modern tasarımlara ve stil çeşitliliğine önem veren kadın ve erkek tüketiciler.",
+            "products": "Jean, pantolon, gömlek, tişört, elbise, ceket, triko, dış giyim, ayakkabı, çanta ve aksesuar.",
+            "prices": "İncelenen seçili erkek straight fit jean modellerinde 2.190–3.590 TL. Fiyat aralığı tüm koleksiyonu temsil etmemektedir.",
+            "positioning": "Güncel moda trendlerini modern tasarımlar ve geniş koleksiyon seçenekleriyle tüketicilere ulaştıran global hazır giyim markası.",
+            "voice": "Modern, sofistike, minimalist, görsel ağırlıklı ve moda odaklı. Editoryal fotoğraflar ve koleksiyon hikâyeleriyle iletişim kuran bir marka.",
+            "channels": "Fiziksel mağazalar, e-ticaret, sosyal medya, dijital koleksiyon tanıtımları, moda ve sanat iş birlikleri.",
+            "strategy": "Moda trendlerine hızlı uyum, esnek koleksiyon yönetimi, yaratıcı iş birlikleri, güçlü görsel iletişim ve fiziksel mağazalarla dijital alışveriş deneyiminin bütünleştirilmesi.",
+            "strengths": "Global marka kimliği, moda trendlerine hızlı uyum, güçlü görsel iletişim, yaratıcı koleksiyonlar, gelişmiş dijital alışveriş deneyimi ve bütünleşik satış kanalları.",
+            "weaknesses": "Trend odaklı ve geniş koleksiyon yaklaşımı, zamansız ve belirli ürün kategorilerinde uzmanlaşan markalara farklılaşma alanı bırakabilir. Bu değerlendirme stratejik bir varsayımdır.",
+            "opportunities": "GREEN FORM; denim uzmanlığı, zamansız kapsül koleksiyonlar, tutarlı minimalist marka kimliği, ayrıntılı beden rehberleri ve kişiselleştirilmiş kombin önerileriyle farklılaşabilir.",
+            "sources": "https://annualreport.inditex.com/anrpxxvui/en/our-drivers\nhttps://www.inditex.com/itxcomweb/cc/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-result\nhttps://www.zara.com/tr/tr/straight-fit-jean-p08062430.html\nhttps://www.zara.com/tr/tr/straight-fit-jean-p04470305.html?v1=573531523",
+            "researchDate": "2026-12-25"
+          },
+          {
+            "name": "COS",
+            "website": "https://www.cos.com/",
+            "type": "Referans marka",
+            "audience": "Minimalist tasarımlara, kaliteli malzemelere, işlevselliğe ve zamansız stile önem veren kadın ve erkek tüketiciler.",
+            "products": "Jean, pantolon, gömlek, tişört, triko, elbise, blazer, dış giyim, çanta, ayakkabı ve aksesuar.",
+            "prices": "Avrupa resmi web sitesinde incelenen seçili kadın jean modelleri 79–100 €. Premium fiyatlandırma yaklaşımı. Türkiye satış fiyatları doğrulanmamıştır.",
+            "positioning": "Modern tasarım, zamansız koleksiyonlar, işçilik ve kalite odaklı, günlük yaşamda premium moda deneyimi sunan global hazır giyim markası.",
+            "voice": "Minimalist, sofistike, sakin, sanatsal ve rafine. Ürün detaylarını, malzeme kalitesini ve tasarım estetiğini öne çıkaran görsel ağırlıklı iletişim.",
+            "channels": "E-ticaret, fiziksel mağazalar, dijital iletişim kanalları, moda defileleri ve yaratıcı iş birlikleri.",
+            "strategy": "Zamansız koleksiyonlar, tasarım odaklı marka hikâyeleri, uluslararası moda etkinlikleri ve tutarlı premium marka deneyimi üzerinden değer oluşturmak.",
+            "strengths": "Tutarlı minimalist marka kimliği, zamansız tasarım anlayışı, malzeme ve işçilik odaklı konumlandırma, sanatsal görsel iletişim ve uluslararası moda deneyimi.",
+            "weaknesses": "Premium fiyatlandırmanın fiyat hassasiyeti yüksek tüketiciler için erişim engeli oluşturma ihtimali. Bu değerlendirme stratejik bir varsayımdır.",
+            "opportunities": "GREEN FORM; minimalist tasarım anlayışını denim uzmanlığı, ulaşılabilir premium fiyatlandırma, genç yetişkinlere yönelik iletişim ve Türkiye pazarına özel kombin önerileriyle birleştirerek farklılaşabilir.",
+            "sources": "https://hmgroup.com/wp-content/uploads/2026/03/HM-Group-Annual-and-sustainability-report-2025.pdf#page=19\nhttps://www.cos.com/en-eu/women/jeans\nhttps://hmgroup.com/news/a-cinematic-return-to-the-runway-cos-unveils-its-spring-summer-2026-collection-during-first-show-in-korea/\nhttps://hmgroup.com/news/introducing-cos-remade-the-brands-first-limited-edition-denim-capsule-crafted-from-20-pre-loved-cos-garments/",
+            "researchDate": "2026-12-25"
+          }
+        ],
+        "audienceInterests": "Moda, denim, minimalizm, kapsül gardırop, kişisel stil, şehir yaşamı, tasarım ve dijital alışveriş. Modern, sosyal, dinamik ve konforuna önem veren bir yaşam tarzı.",
+        "purchaseMotivations": "Kalite, konfor, zamansız tasarım, fiyat-performans dengesi, kişisel tarzını yansıtma ve az parçayla farklı kombinler oluşturabilme.",
+        "purchaseBarriers": "Yüksek fiyatlar, beden uyumsuzluğu, kumaş kalitesi konusunda belirsizlik, marka güvenilirliği, teslimat süresi ve iade koşulları.",
+        "digitalChannels": "Instagram: ürün keşfi ve kombin önerileri. TikTok: kısa videolar ve trendler. Pinterest: stil ilhamı. Google: ürün araştırması ve fiyat karşılaştırması. YouTube: ürün incelemeleri.",
+        "audienceInsights": "GREEN FORM, 18–35 yaş aralığındaki şehirli tüketicilere ulaşmayı hedefleyecektir. Pazarlama stratejisi; zamansız tasarım, konfor, ulaşılabilir premium kalite ve kişisel stil üzerine kurulacaktır. Her müşteri segmentine özel reklam mesajları, ürün önerileri ve dijital içerikler geliştirilecektir.",
+        "audienceResearchSources": "GREEN FORM marka stratejisi, marka DNA çalışması ve rakip analizi değerlendirmeleri. Hedef kitle özellikleri ve personalar stratejik hipotezlerdir. Henüz birincil müşteri araştırması yapılmamıştır.",
+        "audienceResearchDate": "2026-12-25",
+        "personas": [
+          {
+            "name": "Persona 01",
+            "age": "25",
+            "gender": "Kadın",
+            "city": "İstanbul",
+            "profession": "Dijital pazarlama uzmanı",
+            "title": "Persona 1",
+            "segment": "Birincil",
+            "photo": "",
+            "lifestyle": "Kariyer odaklı, sosyal, şehirli ve minimalist. Moda ve tasarımla ilgileniyor.",
+            "needs": "İş hayatında ve sosyal yaşamda kullanabileceği kaliteli, zamansız ve kolay kombinlenebilir kıyafetler.",
+            "motivations": "Az parçayla farklı kombinler oluşturmak, şık görünmek ve kaliteli ürünlere ulaşmak.",
+            "barriers": "Beden uyumsuzluğu, kumaş kalitesi konusunda belirsizlik ve fiyat-kalite dengesizliği.",
+            "channels": "Instagram, Pinterest, Google",
+            "products": "Wide leg jean, gömlek, basic tişört, minimalist çanta.",
+            "basis": "hypothesis"
+          },
+          {
+            "name": "Persona 02",
+            "age": "29",
+            "gender": "Erkek",
+            "city": "Ankara",
+            "profession": "Yazılım uzmanı",
+            "title": "Persona 2",
+            "segment": "İkincil",
+            "photo": "",
+            "lifestyle": "Yoğun çalışan, pratik, sade ve konfor odaklı. Teknoloji, seyahat ve şehir yaşamıyla ilgileniyor.",
+            "needs": "Günlük kullanım için rahat, dayanıklı ve kolay kombinlenebilir kıyafetler.",
+            "motivations": "Fazla zaman harcamadan iyi görünmek, konforlu hissetmek ve uzun süre kullanabileceği ürünler satın almak.",
+            "barriers": "Karmaşık alışveriş deneyimi, beden uyumsuzluğu ve kumaş kalitesine ilişkin yetersiz bilgi.",
+            "channels": "Google, Instagram, YouTube",
+            "products": "Straight fit jean, sweatshirt, basic tişört, denim ceket.",
+            "basis": "hypothesis"
+          },
+          {
+            "name": "Persona 03",
+            "age": "21",
+            "gender": "Kadın",
+            "city": "İzmir",
+            "profession": "Üniversite öğrencisi",
+            "title": "Persona 3",
+            "segment": "Potansiyel",
+            "photo": "",
+            "lifestyle": "Sosyal, enerjik, yaratıcı ve dijital dünyada aktif. Moda trendleri, müzik, sosyal medya ve kişisel stille ilgileniyor.",
+            "needs": "Bütçesine uygun, modern, özgün ve farklı kombinlerde kullanabileceği giyim ürünleri.",
+            "motivations": "Kendi tarzını oluşturmak, trendleri kişiselleştirmek, kampanyalardan yararlanmak ve özgürce giyinmek.",
+            "barriers": "Sınırlı bütçe, yüksek fiyatlar, kargo ücretleri ve zor iade süreçleri.",
+            "channels": "TikTok, Instagram, Pinterest",
+            "products": "Baggy jean, oversize tişört, şapka, bez çanta.",
+            "basis": "hypothesis"
+          }
+        ],
+        "marketInsights": "",
+        "swotInsights": "GREEN FORM, denim uzmanlığı ve minimalist tasarım anlayışını ulaşılabilir premium konumlandırmayla birleştirerek rekabet avantajı oluşturmayı hedefleyecektir. Pazara giriş sürecinde sınırlı kapsül koleksiyonlar, dijital marka iletişimi, içerik üreticisi iş birlikleri ve müşteri deneyimi önceliklendirilecektir. Marka bilinirliği, müşteri güveni ve satış performansı aşamalı olarak geliştirilecek; bütçe, stok ve operasyonel riskler kontrollü biçimde yönetilecektir.",
+        "marketSegment": "Ulaşılabilir premium hazır giyim, denim ve yaşam tarzı.",
+        "uniqueSellingProposition": "Denim odaklı minimalist kapsül koleksiyonlarla az parçadan çok sayıda kombin oluşturma deneyimi.",
+        "brandPromise": "Her gün kendin gibi hissetmeni sağlayan, rahat, özgün ve zamansız tasarımlar.",
+        "pricingStrategy": "Ulaşılabilir premium fiyatlandırma. Ürün kalitesi, tasarım değeri ve tüketicinin satın alma gücü arasında denge kurmayı hedefleyen değer odaklı fiyatlandırma.",
+        "targetBrandImage": "Modern, minimalist, kaliteli, özgün, güvenilir, ulaşılabilir ve zamansız.",
+        "brandTagline": "Designed for everyday.",
+        "supportingBrandMessage": "Zamansız stil. Özgür ifade.",
+        "positioningStatement": "GREEN FORM, modern şehir yaşamında kalite, konfor ve kişisel stil arayan genç yetişkinler için tasarlanan ulaşılabilir premium bir moda ve yaşam tarzı markasıdır. Denim uzmanlığını minimalist tasarım anlayışıyla birleştirerek zamansız, işlevsel ve kolay kombinlenebilir koleksiyonlar sunmayı hedefler. Geçici trendler yerine kalıcı stil anlayışını benimser ve tüketicilerin kendi tarzlarını özgürce ifade etmelerine odaklanır.",
+        "positioningMap": {
+          "axes": {
+            "left": "Trend odaklı",
+            "right": "Zamansız tasarım",
+            "bottom": "Ulaşılabilir fiyat",
+            "top": "Premium fiyat"
+          },
+          "brand": {
+            "x": 85,
+            "y": 45
+          },
+          "visibleCompetitorIds": [
+            "competitor-3219e0f6-5c26-43c9-bb18-8fd2e812bdc3",
+            "competitor-83a51214-b498-4040-aae5-a6dab2c1c17f",
+            "competitor-f03a8e2a-bf4f-499d-be7b-3b5dea2d05cd",
+            "competitor-a372b9a0-47b0-444b-aaee-de962d5883f3",
+            "competitor-7388dd87-c588-4b56-80ea-973d6981b563"
+          ],
+          "competitors": {
+            "competitor-3219e0f6-5c26-43c9-bb18-8fd2e812bdc3": {
+              "x": 60,
+              "y": 45
+            },
+            "competitor-83a51214-b498-4040-aae5-a6dab2c1c17f": {
+              "x": 75,
+              "y": 80
+            },
+            "competitor-f03a8e2a-bf4f-499d-be7b-3b5dea2d05cd": {
+              "x": 20,
+              "y": 15
+            },
+            "competitor-a372b9a0-47b0-444b-aaee-de962d5883f3": {
+              "x": 30,
+              "y": 55
+            },
+            "competitor-7388dd87-c588-4b56-80ea-973d6981b563": {
+              "x": 90,
+              "y": 90
+            }
+          }
+        },
+        "positioningDifferentiation": {
+          "competitor-3219e0f6-5c26-43c9-bb18-8fd2e812bdc3": "Denim odaklı ürün stratejisini daha seçici, minimalist ve zamansız kapsül koleksiyonlarla birleştirmek. Günlük yaşamın farklı alanlarına uyum sağlayan kombin önerileriyle bütüncül bir stil deneyimi sunmak.",
+          "competitor-83a51214-b498-4040-aae5-a6dab2c1c17f": "Denim kültürünü modern minimalist tasarımlarla yeniden yorumlamak. Genç yetişkinlere ulaşılabilir premium fiyatlandırma ve günlük kullanıma uygun çok yönlü koleksiyonlar sunmak.",
+          "competitor-f03a8e2a-bf4f-499d-be7b-3b5dea2d05cd": "Geniş ürün çeşitliliği yerine denim odaklı, özenle seçilmiş kapsül koleksiyonlara yoğunlaşmak. Tutarlı marka kimliği ve zamansız tasarım anlayışıyla farklılaşmak.",
+          "competitor-a372b9a0-47b0-444b-aaee-de962d5883f3": "Hızlı değişen moda trendleri yerine uzun süre kullanılabilecek zamansız tasarımlara odaklanmak. Az parçayla farklı kombinler oluşturulmasını sağlayan koleksiyonlar geliştirmek.",
+          "competitor-7388dd87-c588-4b56-80ea-973d6981b563": "Minimalist ve premium tasarım anlayışını genç yetişkinlerin satın alma gücüne uygun fiyatlandırma hedefiyle birleştirmek. Denim odaklı, daha dinamik ve kişiselleştirilmiş bir marka deneyimi oluşturmak."
+        }
+      }
+    },
+    {
+      "stage": 2,
+      "name": "Performans Pazarlaması",
+      "content": {
+        "platforms": [
+          "Google Ads",
+          "Meta Ads",
+          "TikTok Ads"
+        ],
+        "current": {
+          "spend": "",
+          "revenue": "",
+          "impressions": "",
+          "clicks": "",
+          "conversions": ""
+        },
+        "compare": {
+          "spend": "",
+          "revenue": "",
+          "impressions": "",
+          "clicks": "",
+          "conversions": ""
+        },
+        "campaignName": "GREEN FORM — Designed for Everyday",
+        "objective": "Bilinirlik",
+        "audience": "Türkiye'de yaşayan, 18–35 yaş aralığında, denim, minimalist moda, günlük giyim ve kişisel stille ilgilenen kadın ve erkek tüketiciler. Öncelikli şehirler: İstanbul, Ankara, İzmir, Antalya ve Bursa.",
+        "format": "Kısa video",
+        "duration": "30",
+        "adCopy": "Her güne uyum sağlayan zamansız parçalar. Modern denim, sade tasarımlar ve özgür kombinler. GREEN FORM ile kendi tarzını keşfet. Designed for everyday.",
+        "budgetTotal": "59996",
+        "optimizationRecommendations": "GREEN FORM'un ilk 30 günlük lansman kampanyasında marka bilinirliği ve ürün keşfi önceliklendirilecektir. Meta Ads, Google Ads ve TikTok Ads performansları düzenli olarak takip edilecek; reklam mesajları, görsel içerikler ve hedef kitle segmentleri gerçek kampanya verilerine göre değerlendirilecektir.\n\nKampanya başladıktan sonra gösterim, tıklama, CTR, CPC ve CPM göstergeleri analiz edilecek; dönüşüm verileri oluştuğunda CPA, CVR ve ROAS değerlendirilecektir. Bütçe dağılımı elde edilen sonuçlara göre yeniden düzenlenecektir.\n\nHenüz gerçek reklam harcaması ve performans verisi bulunmadığından bu çalışma planlanan optimizasyon stratejisini temsil etmektedir.",
+        "share_Google Ads": "30",
+        "share_Meta Ads": "51",
+        "share_TikTok Ads": "19"
+      }
+    },
+    {
+      "stage": 3,
+      "name": "Sosyal Medya Yönetimi",
+      "content": {
+        "form": {
+          "platform": "",
+          "format": "",
+          "category": "Bilgilendirici",
+          "brandName": "GREEN FORM",
+          "title": "",
+          "caption": "",
+          "tags": "",
+          "cta": "",
+          "visual": "",
+          "date": "",
+          "topic": "",
+          "competitorName": "Mavi",
+          "competitorFormats": "",
+          "competitorFrequency": "",
+          "competitorVoice": "",
+          "competitorPublic": "",
+          "influencerName": "",
+          "influencerUrl": "",
+          "influencerPlatform": "",
+          "followers": "",
+          "brandFit": "",
+          "collabIdea": "",
+          "researchInsights": "Instagram ve TikTok üzerinden marka bilinirliği oluşturulacak. Denim kombinleri, minimalist moda ve içerik üreticisi iş birlikleri önceliklendirilecek.",
+          "replyDrafts": "Olumlu yorum: Güzel yorumun için teşekkür ederiz! 💚\n\nOlumsuz yorum: Geri bildirimin için teşekkür ederiz. Sana yardımcı olabilmemiz için bizimle özel mesaj üzerinden iletişime geçebilirsin.",
+          "faqNotes": "Beden seçimi, ürün içerikleri, teslimat, iade ve değişim koşulları. Yanıtlar satış politikaları kesinleştiğinde hazırlanacak.",
+          "crisisNotes": " Müşteri geri bildirimlerine hızlı, saygılı ve çözüm odaklı yaklaşılacak. Doğrulanmamış bilgiler paylaşılmayacak."
+        },
+        "posts": [
+          {
+            "platform": "Instagram",
+            "title": "Designed for everyday.",
+            "topic": "Marka lansmanı",
+            "format": "Gönderi",
+            "category": "İlham verici",
+            "caption": "Zamansız parçalar. Özgür kombinler. GREEN FORM ile kendi tarzını keşfet.",
+            "tags": "#GREENFORM #DesignedForEveryday #DenimStyle",
+            "cta": "Koleksiyonu Keşfet",
+            "visual": "Minimalist denim koleksiyonu",
+            "date": "2027-01-04",
+            "brandName": "GREEN FORM",
+            "image": ""
+          },
+          {
+            "platform": "TikTok",
+            "title": "1 Jean, 3 Farklı Stil",
+            "topic": "Denim koleksiyonu",
+            "format": "Kısa Video",
+            "category": "Bilgilendirici",
+            "caption": "Bir jean, üç farklı kombin. Kendi tarzını özgürce oluştur.",
+            "tags": "#GREENFORM #DenimStyle #OutfitIdeas",
+            "cta": "İlham Al",
+            "visual": "Üç farklı denim kombini",
+            "date": "2027-01-06",
+            "brandName": "GREEN FORM",
+            "image": ""
+          }
+        ],
+        "trends": [
+          {
+            "title": "Minimalist moda ve denim",
+            "url": "https://trends.google.com/trends/",
+            "note": "Kapsül gardırop ve denim kombinlerine yönelik arama ilgisi araştırılacak."
+          }
+        ],
+        "competitors": [],
+        "influencers": [],
+        "categories": [
+          "Bilgilendirici",
+          "İlham verici",
+          "Eğlendirici",
+          "Satış odaklı",
+          "Etkileşim odaklı",
+          "Güven oluşturan"
+        ],
+        "contentImage": ""
+      }
+    },
+    {
+      "stage": 4,
+      "name": "SEO, SEM & GEO",
+      "content": {
+        "fields": {
+          "keywordPriority": "Normal",
+          "seoStrategy": "Denim ve minimalist giyim odaklı anahtar kelimeler kullanılacaktır. Ürün açıklamaları, kategori sayfaları ve kombin önerileri arama motorlarına uygun hazırlanacaktır. Mobil uyumluluk, sayfa hızı ve kullanıcı deneyimi önceliklendirilecektir.",
+          "adBrand": "GREEN FORM",
+          "adWebsite": "",
+          "pathOne": "koleksiyon",
+          "pathTwo": "denim",
+          "adObjective": "Marka bilinirliği",
+          "adKeywords": "Denim koleksiyonu\nKadın jean\nErkek jean\nMinimalist giyim",
+          "negativeKeywords": "",
+          "geoPlatform": "ChatGPT",
+          "geoDate": "",
+          "geoQuestion": "Türkiye'de minimalist ve zamansız denim koleksiyonları sunan moda markaları hangileridir?",
+          "geoSource": "",
+          "geoNotes": "",
+          "consistency": "",
+          "contentQuality": "",
+          "sourceTrust": "",
+          "qualityNotes": "",
+          "geoStrategy": "Markanın yapay zekâ aramalarında görünürlüğünü artırmak için tutarlı marka bilgileri, açıklayıcı ürün içerikleri ve güvenilir kaynaklarla desteklenen özgün içerikler hazırlanacaktır. Marka henüz yayında değildir."
+        },
+        "checks": {
+          "titles": false,
+          "mobile": false,
+          "speed": false,
+          "content": false,
+          "indexing": false,
+          "meta": false
+        },
+        "geoRadios": {
+          "geoMention": "unknown",
+          "geoCited": "unknown"
+        },
+        "keywords": [
+          {
+            "term": "Kapsül gardırop",
+            "intent": "Bilgi edinme",
+            "priority": "Normal"
+          },
+          {
+            "term": "Denim kombinleri",
+            "intent": "Bilgi edinme",
+            "priority": "Normal"
+          },
+          {
+            "term": "Minimalist giyim",
+            "intent": "Ürün araştırma",
+            "priority": "Yüksek"
+          },
+          {
+            "term": "Erkek jean pantolon",
+            "intent": "Satın alma",
+            "priority": "Yüksek"
+          },
+          {
+            "term": "Kadın jean pantolon",
+            "intent": "Satın alma",
+            "priority": "Yüksek"
+          }
+        ],
+        "competitors": [],
+        "opportunities": [],
+        "reviews": [],
+        "headlines": [
+          "GREEN FORM Denim",
+          "Zamansız Stil, Özgür İfade",
+          "Denim Koleksiyonunu Keşfet"
+        ],
+        "descriptions": [
+          "Modern denim ve zamansız tasarımlarla kendi stilini keşfet. GREEN FORM.",
+          "Günlük yaşamına uyum sağlayan sade ve özgün kombinlerden ilham al."
+        ],
+        "selectedTab": "geo",
+        "editorTab": "targeting",
+        "device": "desktop"
+      }
+    },
+    {
+      "stage": 5,
+      "name": "Kreatif & İçerik",
+      "content": {
+        "fields": {
+          "designBrand": "GREEN FORM",
+          "designTitle": "Designed for everyday.",
+          "designDescription": "Zamansız stil. Özgür ifade.",
+          "designCta": "Koleksiyonu Keşfet",
+          "designFontSize": "42",
+          "designLayout": "center",
+          "designScheme": "light",
+          "designComposition": "type",
+          "headingFont": "Space Grotesk",
+          "bodyFont": "Inter",
+          "copySlogan": "Designed for everyday.",
+          "copyAd": "Zamansız parçalar, özgür kombinler. GREEN FORM ile kendi tarzını keşfet.",
+          "copyProduct": "Modern şehir yaşamına uyum sağlayan, konfor ve sade tasarımı bir araya getirmeyi hedefleyen denim koleksiyonu.",
+          "copyCampaign": "Designed for Everyday: Günlük yaşamın farklı anlarına uyum sağlayan zamansız kombinlerin Instagram, TikTok ve Google reklamlarıyla tanıtılması."
+        },
+        "colors": [
+          "#234536",
+          "#879477",
+          "#F3F1E8",
+          "#C5B49D"
+        ],
+        "format": "square",
+        "media": {},
+        "scenes": [
+          {
+            "title": "Açılış",
+            "duration": "5",
+            "text": "Designed for everyday.",
+            "note": "Şehirde yürüyen modeller"
+          },
+          {
+            "title": "Koleksiyon",
+            "duration": "5",
+            "text": "Zamansız stil.",
+            "note": "Denim ve kombin detayları"
+          },
+          {
+            "title": "Kapanış",
+            "duration": "5",
+            "text": "GREEN FORM",
+            "note": "Logo ve kampanya sloganı"
+          }
+        ],
+        "inspirations": [],
+        "selectedTool": "ideas"
+      }
+    },
+    {
+      "stage": 6,
+      "name": "Yapay Zekâ Pazarlaması",
+      "content": {
+        "studio": {
+          "brand": "GREEN FORM",
+          "goal": "İlk 90 günde marka bilinirliği oluşturmak ve müşteri kazanmak.",
+          "audience": "18–35 yaş arası, minimalist giyim ve denim ürünlerine ilgi duyan kadın ve erkek tüketiciler.",
+          "tone": "Samimi",
+          "context": "Designed for Everyday kampanyası için Instagram, TikTok ve Google odaklı 90 günlük dijital pazarlama stratejisi hazırla. Gerçekleşmemiş performans verileri üretme.",
+          "workspace": "strategy",
+          "preview": "Çalışma alanı: Pazarlama Stratejisi\n\nMarka: GREEN FORM\nPazarlama hedefi: İlk 90 günde marka bilinirliği oluşturmak ve müşteri kazanmak.\nHedef kitle: 18–35 yaş arası, minimalist giyim ve denim ürünlerine ilgi duyan kadın ve erkek tüketiciler.\nİletişim dili: Samimi\nMarka stratejisi bağlamı: Sektör: Moda ve hazır giyim · Hedef pazar: Türkiye · Marka hikâyesi: GREEN FORM, modern şehir yaşamından ilham alan, zamansız tasarımları konfor ve işlevsellikle buluşturan ulaşılabilir premium bir moda ve yaşam tarzı markası konseptidir. Denim, günlük giyim ve aksesuar koleksiyonlarıyla tüketicilerin kendi tarzlarını özgürce ifade etmelerini hedefler. Doğrudan tüketiciye ulaşan e-ticaret odaklı bir iş modeli benimser. · Misyon: Modern tasarımı, konforu ve işlevselliği bir araya getirerek kadın ve erkek tüketicilere ulaşılabilir premium giyim deneyimi sunmak. · Vizyon: Türkiye'de zamansız moda anlayışıyla tanınan, tercih edilen ve uluslararası pazarlara açılmayı hedefleyen güçlü bir yaşam tarzı markası olmak. · Marka değerleri: Sadelik, özgünlük, kalite, konfor, kapsayıcılık ve şeffaflık. · Pazardaki konumu: GREEN FORM, modern şehir yaşamına yönelik zamansız denim ve günlük giyim koleksiyonları sunmayı hedefleyen, minimalist tasarım anlayışını konfor ve ulaşılabilir premium fiyatlandırmayla birleştiren bir moda ve yaşam tarzı markasıdır. · Değer önerisi: Modern tasarım, günlük konfor ve ulaşılabilir premium kaliteyi bir araya getiren, farklı yaşam alanlarına uyum sağlayan zamansız giyim koleksiyonları. · Farklılaşma: Denim uzmanlığı geliştirme hedefi, tutarlı minimalist marka kimliği, seçili kapsül koleksiyonlar, kişiselleştirilmiş kombin önerileri ve doğrudan tüketiciye yönelik dijital alışveriş deneyimi. · Marka kişiliği: Modern, minimalist, özgüvenli, samimi, yaratıcı, doğal ve zamansız. · İletişim dili: Sade, samimi, ilham verici ve özgüvenli bir iletişim dili. Tüketicilere kendilerini özgürce ifade edebilecekleri bir yaşam tarzı sunmayı hedefleyen, satış baskısı oluşturmayan, anlaşılır ve güven veren bir yaklaşım. · Görsel kimlik: Modern Doğal Minimalizm tasarım konsepti. Orman yeşili (#234536), adaçayı yeşili (#879477), sıcak krem (#F3F1E8), kum beji (#C5B49D) ve antrasit (#242424) renk paleti. Minimalist tipografik logo, Manrope ve Inter yazı tipleri. Doğal ışık, modern şehir mimarisi, denim dokuları, geniş boşluklar ve sade kompozisyonlar. · Pazar eğilimleri: Kapsül gardırop, rahat kesim denim, wide leg ve straight fit jean modelleri, sessiz lüks, zamansız minimalizm, cinsiyetsiz moda, sosyal ticaret, kısa video içerikleri ve kullanıcı üretimli içerikler (UGC). GREEN FORM, bu eğilimleri zamansız ürün koleksiyonları, kombin önerileri ve özgün dijital pazarlama kampanyalarıyla değerlendirmeyi hedeflemektedir. · Pazar fırsatları: Geniş e-ticaret pazarı, sosyal medya üzerinden ürün keşfi, doğrudan tüketiciye satış, kişiselleştirilmiş müşteri deneyimi ve denim odaklı marka uzmanlaşması. · Pazar riskleri: Yoğun rekabet, fiyat hassasiyeti, reklam maliyetleri, marka bilinirliğinin düşük olması, beden kaynaklı iadeler, stok yönetimi ve ekonomik dalgalanmalar. · SWOT güçlü yönler: • Tutarlı, modern ve minimalist marka kimliği.\n• Denim ve zamansız kapsül koleksiyonlara odaklanan ürün stratejisi.\n• Ulaşılabilir premium konumlandırma hedefi.\n• Doğrudan tüketiciye ulaşmayı amaçlayan e-ticaret iş modeli.\n• Farklı müşteri segmentlerine yönelik kişiselleştirilmiş pazarlama yaklaşımı.\n• Dijital kanallara uyumlu yaratıcı marka konsepti. · SWOT zayıf yönler: • Yeni marka olması nedeniyle düşük marka bilinirliği.\n• Mevcut müşteri tabanı ve sadakat geçmişinin bulunmaması.\n• Gerçek satış ve kampanya performansı verilerinin bulunmaması.\n• Ürün kalitesi ve fiyatlandırmanın henüz tüketiciler tarafından doğrulanmamış olması.\n• Üretim, tedarik ve lojistik kapasitesinin henüz netleşmemesi.\n• Hedef kitle hipotezlerinin müşteri araştırmalarıyla doğrulanmamış olması. · SWOT fırsatlar: • E-ticaret üzerinden geniş tüketici kitlelerine ulaşma potansiyeli.\n• Instagram ve TikTok üzerinden ürün keşfi ve marka bilinirliği oluşturma.\n• Minimalist moda ve kapsül gardırop yaklaşımına yönelik talebi değerlendirme.\n• Mikro influencer ve içerik üreticileriyle iş birlikleri.\n• Kişiselleştirilmiş kombin ve ürün önerileriyle farklılaşma.\n• Türkiye pazarından uluslararası pazarlara açılma potansiyeli. · SWOT tehditler: • Mavi, Levi's, Zara ve Koton gibi güçlü markalarla rekabet.\n• Rakiplerin indirim ve kampanya stratejileri.\n• Dijital reklam ve müşteri edinme maliyetlerinin yükselme riski.\n• Enflasyon, döviz kuru ve üretim maliyetlerindeki dalgalanmalar.\n• Tüketicilerin fiyat hassasiyeti.\n• Beden uyumsuzluğundan kaynaklanabilecek iadeler ve stok yönetimi riskleri. · 30 günlük plan: • Marka kimliği ve görsel tasarım kılavuzunu tamamla.\n• Denim, Essentials ve Accessories koleksiyonlarını planla.\n• Ürün, fiyat ve rakip araştırmalarını doğrula.\n• Hedef kitle ve müşteri persona hipotezlerini değerlendir.\n• E-ticaret sitesi ve sosyal medya hesaplarını hazırla.\n• SEO anahtar kelime stratejisini oluştur.\n• Lansman kampanyası ve içerik takvimini hazırla.\n• Reklam bütçesi ve başarı kriterlerini belirle. · 60 günlük plan: • GREEN FORM lansman kampanyasını başlat.\n• Instagram ve TikTok içeriklerini düzenli yayınla.\n• Meta Ads ve Google Ads kampanyalarını uygula.\n• Mikro influencer iş birliklerini başlat.\n• Kombin önerileri ve ürün tanıtım içerikleri oluştur.\n• E-posta pazarlaması ve müşteri karşılama akışını başlat.\n• Reklam görselleri ve mesajları için A/B testleri planla ve uygula.\n• Trafik, etkileşim, satış ve reklam performansını ölç.\n• Müşteri geri bildirimlerini değerlendir. · 90 günlük plan: • Kampanya ve kanal performanslarını karşılaştır.\n• Başarılı reklam ve içeriklerin bütçesini optimize et.\n• Düşük performanslı kampanyaları iyileştir.\n• Yeniden pazarlama kampanyaları oluştur.\n• Müşteri sadakati ve tekrar satın alma stratejilerini geliştir.\n• Ürün taleplerini, stokları ve iade nedenlerini değerlendir.\n• Web sitesi alışveriş deneyimini iyileştir.\n• Yeni koleksiyon ve büyüme fırsatlarını belirle.\n• 90 günlük performans raporunu ve sonraki dönem stratejisini hazırla.\nEk bağlam: Designed for Everyday kampanyası için Instagram, TikTok ve Google odaklı 90 günlük dijital pazarlama stratejisi hazırla. Gerçekleşmemiş performans verileri üretme.\n\nGörev: Verilen marka bilgilerine dayanarak pazarlama stratejisi taslağı hazırla. Marka konumlandırmasını ve hedeflerle uyumunu açıkla. Eksik bilgileri belirt; varsayım veya doğrulanmamış sonuç üretme."
+        },
+        "memory": {},
+        "decisions": [],
+        "commands": [],
+        "personal": {}
+      }
+    },
+    {
+      "stage": 7,
+      "name": "Veri & Pazarlama Analitiği",
+      "content": {
+        "records": [],
+        "analysisNotes": "Marka lansmanı sonrasında gelir, web sitesi trafiği, dönüşüm oranı ve reklam getirisi düzenli olarak takip edilecektir. Performans sonuçları haftalık değerlendirilecek ve pazarlama stratejisi gerçek verilere göre güncellenecektir. Henüz ölçülmüş performans verisi bulunmamaktadır.",
+        "channelStrategy": "Instagram ve TikTok marka bilinirliği, Google Ads müşteri kazanımı, SEO organik trafik, e-posta pazarlaması ise müşteri sadakati için kullanılacaktır. Bütçe ve içerik planları ölçülen kanal performansına göre güncellenecektir."
+      }
+    },
+    {
+      "stage": 8,
+      "name": "CRM & E-posta Pazarlaması",
+      "content": {
+        "activeTemplate": "welcome",
+        "device": "desktop",
+        "templates": {
+          "welcome": {
+            "brand": "GREEN FORM",
+            "subject": "GREEN FORM dünyasına hoş geldin!",
+            "heading": "Hoş geldiniz",
+            "button": "Koleksiyonu Keşfet",
+            "message": "GREEN FORM dünyasına hoş geldin!\n\nZamansız tasarımlar, özgür kombinler ve günlük yaşamına uyum sağlayan parçalarla kendi stilini keşfet.\n\nZamansız stil. Özgür ifade.",
+            "image": "",
+            "brandColor": "#234536",
+            "brandColorText": "#234536",
+            "accent": "#879477",
+            "accentText": "#879477"
+          }
+        },
+        "groups": {
+          "new": "Samimi, sade ve güven veren bir iletişim dili. Hoş geldiniz mesajları, ürün önerileri ve kişisel stil ilhamları."
+        },
+        "loyalty": {},
+        "groupPlans": {
+          "new": {
+            "approach": "Samimi, sade ve güven veren bir iletişim dili. Hoş geldiniz mesajları, ürün önerileri ve kişisel stil ilhamları.",
+            "offers": "İlk alışverişe özel %10 indirim, ücretsiz kargo fırsatları ve yeni koleksiyonlara erken erişim.",
+            "rewards": "Alışverişlerden kazanılan sadakat puanları, doğum gününe özel indirimler ve arkadaşını davet et ödülleri.",
+            "loyalty": "Kişiselleştirilmiş ürün önerileri, özel üye avantajları ve düzenli koleksiyon duyurularıyla uzun vadeli müşteri bağlılığı oluşturmak.",
+            "winback": "60 gün boyunca tekrar alışveriş yapmayan müşterilere kişiselleştirilmiş ürün önerileri ve geri dönüşe özel fırsatlar sunmak."
+          }
+        },
+        "activeGroup": "new"
+      }
+    },
+    {
+      "stage": 9,
+      "name": "Büyüme Pazarlaması",
+      "content": {
+        "creativeDrafts": {
+          "A": "Zamansız stil. Özgür ifade.",
+          "B": "Daha az parça. Daha çok kombin."
+        },
+        "testNotes": {
+          "hypothesis": "Ürün faydasını ve kombin çeşitliliğini vurgulayan B tasarımının, yaşam tarzı odaklı A tasarımına göre daha yüksek tıklama oranı sağlayabileceği öngörülmektedir.",
+          "successCriteria": "Meta Ads üzerinde 7 günlük test planlanmaktadır. Aynı hedef kitle ve eşit bütçeyle CTR ve CPC değerleri karşılaştırılacaktır. Yeterli veri elde edildiğinde daha yüksek CTR ve daha düşük CPC sağlayan tasarım değerlendirilecektir.",
+          "actualResult": ""
+        },
+        "activePhase": "30"
+      }
+    },
+    {
+      "stage": 10,
+      "name": "Web & Dijital Deneyim",
+      "content": {
+        "fields": {
+          "title": "Designed for everyday.",
+          "description": "Zamansız denim, günlük giyim ve özgür kombinler. Kendi stilini GREEN FORM ile keşfet."
+        },
+        "vitrine": {
+          "title": "Designed for everyday.",
+          "description": "Zamansız denim, günlük giyim ve özgür kombinler. Kendi stilini GREEN FORM ile keşfet.",
+          "theme": "light",
+          "device": "desktop"
+        },
+        "headingFont": "Space Grotesk",
+        "bodyFont": "Inter"
+      }
+    }
+  ],
+  "savedWork": [
+    {
+      "stage": 9,
+      "workspace": "growth",
+      "workspaceLabel": "Büyüme Stüdyosu",
+      "service": "09 — Büyüme Pazarlaması",
+      "title": "Zamansız stil. Özgür ifade."
+    },
+    {
+      "stage": 8,
+      "workspace": "strategy",
+      "workspaceLabel": "Müşteri Stratejisi",
+      "service": "08 — CRM & E-posta Pazarlaması",
+      "title": "Hoş geldiniz"
+    },
+    {
+      "stage": 8,
+      "workspace": "email",
+      "workspaceLabel": "E-posta Stüdyosu",
+      "service": "08 — CRM & E-posta Pazarlaması",
+      "title": "Hoş geldiniz"
+    },
+    {
+      "stage": 6,
+      "workspace": "prompts",
+      "workspaceLabel": "Komut Stüdyosu",
+      "service": "06 — Yapay Zekâ Pazarlaması",
+      "title": "Komut Stüdyosu"
+    },
+    {
+      "stage": 5,
+      "workspace": "ideas",
+      "workspaceLabel": "Fikir Stüdyosu",
+      "service": "05 — Kreatif & İçerik",
+      "title": "Designed for everyday."
+    },
+    {
+      "stage": 5,
+      "workspace": "design",
+      "workspaceLabel": "Tasarım Stüdyosu",
+      "service": "05 — Kreatif & İçerik",
+      "title": "Designed for everyday."
+    },
+    {
+      "stage": 5,
+      "workspace": "identity",
+      "workspaceLabel": "Marka Kimliği",
+      "service": "05 — Kreatif & İçerik",
+      "title": "Marka Kimliği"
+    },
+    {
+      "stage": 4,
+      "workspace": "sem",
+      "workspaceLabel": "SEM",
+      "service": "04 — SEO, SEM & GEO",
+      "title": "SEM"
+    },
+    {
+      "stage": 4,
+      "workspace": "seo",
+      "workspaceLabel": "SEO",
+      "service": "04 — SEO, SEM & GEO",
+      "title": "SEO"
+    },
+    {
+      "stage": 3,
+      "workspace": "community",
+      "workspaceLabel": "Topluluk Yönetimi",
+      "service": "03 — Sosyal Medya Yönetimi",
+      "title": "1 Jean, 3 Farklı Stil"
+    },
+    {
+      "stage": 3,
+      "workspace": "research",
+      "workspaceLabel": "Araştırma Merkezi",
+      "service": "03 — Sosyal Medya Yönetimi",
+      "title": "1 Jean, 3 Farklı Stil"
+    },
+    {
+      "stage": 3,
+      "workspace": "calendar",
+      "workspaceLabel": "İçerik Takvimi",
+      "service": "03 — Sosyal Medya Yönetimi",
+      "title": "1 Jean, 3 Farklı Stil"
+    },
+    {
+      "stage": 3,
+      "workspace": "content",
+      "workspaceLabel": "İçerik Stüdyosu",
+      "service": "03 — Sosyal Medya Yönetimi",
+      "title": "Designed for everyday."
+    },
+    {
+      "stage": 2,
+      "workspace": "budget",
+      "workspaceLabel": "Bütçe Planlayıcı",
+      "service": "02 — Performans Pazarlaması",
+      "title": "GREEN FORM — Designed for Everyday"
+    },
+    {
+      "stage": 2,
+      "workspace": "campaign",
+      "workspaceLabel": "Kampanya Stüdyosu",
+      "service": "02 — Performans Pazarlaması",
+      "title": "GREEN FORM — Designed for Everyday"
+    },
+    {
+      "stage": 1,
+      "workspace": "roadmap-card",
+      "workspaceLabel": "Strateji Yol Haritası",
+      "service": "01 — Marka Stratejisi",
+      "title": "Strateji Yol Haritası"
+    },
+    {
+      "stage": 1,
+      "workspace": "identity-card",
+      "workspaceLabel": "Marka Kimliği",
+      "service": "01 — Marka Stratejisi",
+      "title": "Marka Kimliği"
+    },
+    {
+      "stage": 1,
+      "workspace": "positioning-card",
+      "workspaceLabel": "Marka Konumlandırması",
+      "service": "01 — Marka Stratejisi",
+      "title": "Marka Konumlandırması"
+    },
+    {
+      "stage": 1,
+      "workspace": "swot-card",
+      "workspaceLabel": "SWOT Analizi",
+      "service": "01 — Marka Stratejisi",
+      "title": "SWOT Analizi"
+    },
+    {
+      "stage": 1,
+      "workspace": "audience-card",
+      "workspaceLabel": "Hedef Kitle",
+      "service": "01 — Marka Stratejisi",
+      "title": "Hedef Kitle"
+    },
+    {
+      "stage": 1,
+      "workspace": "competitor-card",
+      "workspaceLabel": "Rakip Analizi",
+      "service": "01 — Marka Stratejisi",
+      "title": "Rakip Analizi"
+    },
+    {
+      "stage": 1,
+      "workspace": "brand-definition-card",
+      "service": "01 — Marka Stratejisi",
+      "title": "Pazarlama çalışması"
+    },
+    {
+      "stage": 1,
+      "workspace": "market-card",
+      "workspaceLabel": "Pazar Araştırması",
+      "service": "01 — Marka Stratejisi",
+      "title": "Pazar Araştırması"
+    },
+    {
+      "stage": 1,
+      "workspace": "dna-card",
+      "workspaceLabel": "Marka DNA",
+      "service": "01 — Marka Stratejisi",
+      "title": "Marka DNA"
+    }
+  ],
+  "visualAssets": [],
+  "notices": [
+    "GREEN FORM, örnek çalışma amacıyla oluşturulmuş kurgusal marka senaryosudur.",
+    "Araştırma ve rakip notları proje sahibinin manuel kayıtlarıdır; yayına hazırlıkta bağımsız olarak yeniden doğrulanmamıştır. Kaydedilmiş kaynak ve tarih bilgileri varsa içerikle birlikte gösterilir.",
+    "Yedekte gerçekleşmiş reklam harcaması, satış veya analitik kayıt bulunmuyor. Bütçe değerleri planlama girdisidir; performans sonucu değildir.",
+    "A/B testi bir hipotez ve plan olarak kaydedilmiştir; gerçekleşmiş test sonucu yoktur.",
+    "Persona adları anonimleştirilmiştir. Yedekte GREEN FORM’a özgü logo, persona fotoğrafı veya kullanıcı görseli bulunmadı."
+  ]
+}

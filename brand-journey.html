@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#F8F9FC">
+  <title>Marketing Studio — Marka Tanıma</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="creative-playground.css"><link rel="stylesheet" href="stage-02.css">
+</head>
+<body class="journey-page">
+  <main class="split-layout">
+    <aside class="visual-side">
+      <a class="brand" href="index.html#top" aria-label="Marketing Studio ana sayfa"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="journey-m" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#CCF663"/><stop offset=".48" stop-color="#8B5CF6"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient></defs><path d="M5 31V9h6l9 12 9-12h6v22h-7V20l-8 10-8-10v11z" fill="url(#journey-m)"/></svg><span>marketing studio<span class="brand-dot">.</span></span></a>
+      <div class="visual-orb"><img src="assets/soft-futurism-orb.png" alt=""><canvas class="orb-motion" aria-hidden="true"></canvas></div>
+      <div class="visual-message"><div class="section-kicker">MARKA YOLCULUĞU · 01—06</div><h1>Önce markanızı tanıyalım.</h1><p>Yanıtlarınızı dilediğiniz zaman değiştirebilirsiniz.</p></div>
+    </aside>
+    <section class="journey-form-side">
+      <div class="journey-form-content">
+        <div class="journey-topline"><span class="form-kicker">MARKA TANIMA</span><button class="theme-toggle" type="button" aria-label="Koyu temaya geç" title="Temayı değiştir"><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.5 8.5 0 1 0 20.2 15.2Z"/></svg></button></div>
+        <div class="progress-track" aria-label="Altı adımlı marka tanıma ilerlemesi"><span class="active"></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="step-count" id="step-count">ADIM 01 / 06</p>
+        <form id="journey-form" novalidate>
+          <section class="journey-step active" data-step="0" aria-labelledby="step-title-1">
+            <h2 id="step-title-1">Markanızı Tanıyalım</h2><p class="step-description">Başlamak için birkaç temel bilgi yeterli.</p>
+            <div class="field"><label for="brand-name">Marka adı</label><input id="brand-name" name="brandName" placeholder="Markanızın adı" required></div>
+            <div class="field"><label for="brand-sector">Sektör</label><select id="brand-sector" name="sector" required><option value="">Sektör seçin</option><option>Kozmetik ve güzellik</option><option>Moda ve yaşam</option><option>Yiyecek ve içecek</option><option>Teknoloji</option><option>Eğitim</option><option>Sağlık ve iyi yaşam</option><option>Hizmet</option><option>Diğer</option></select></div>
+            <div class="field"><span class="field-label">Marka durumu</span><div class="choice-grid"><label class="choice-card"><input type="radio" name="brandStatus" value="Fikir aşamasında" required> Fikir aşamasında</label><label class="choice-card"><input type="radio" name="brandStatus" value="Yeni marka" required> Yeni marka</label><label class="choice-card"><input type="radio" name="brandStatus" value="Aktif marka" required> Aktif marka</label></div></div>
+          </section>
+          <section class="journey-step" data-step="1" aria-labelledby="step-title-2">
+            <h2 id="step-title-2">Marka Hikâyeniz</h2><p class="step-description">Markanızı ve ortaya çıkış fikrini kendi cümlelerinizle anlatın.</p>
+            <div class="field"><label for="brand-story">Marka açıklaması</label><textarea id="brand-story" name="story" placeholder="Markanız ne sunuyor, nasıl bir ihtiyaçtan doğdu?" required></textarea></div>
+            <div class="field"><label for="brand-website">Web sitesi <span class="field-optional">(isteğe bağlı)</span></label><input id="brand-website" name="website" type="url" placeholder="https://"></div>
+          </section>
+          <section class="journey-step" data-step="2" aria-labelledby="step-title-3">
+            <h2 id="step-title-3">Hedef Kitleniz</h2><p class="step-description">Ulaşmak istediğiniz pazar ve müşterileri tanımlayın.</p>
+            <div class="field"><label for="target-market">Hedef pazar</label><input id="target-market" name="targetMarket" placeholder="Örn. Türkiye, Avrupa, yerel pazar" required></div>
+            <div class="field"><label for="target-audience">Hedef müşteri kitlesi</label><input id="target-audience" name="targetAudience" placeholder="Örn. 25–40 yaş arası bakımına önem veren kişiler" required></div>
+            <label class="checkline"><input type="checkbox" id="audience-unknown" name="audienceUnknown"> Henüz bilmiyorum</label>
+          </section>
+          <section class="journey-step" data-step="3" aria-labelledby="step-title-4">
+            <h2 id="step-title-4">Pazarlama Hedefleriniz</h2><p class="step-description">Birden fazla hedef seçebilirsiniz.</p>
+            <div class="choice-grid two-col goals-grid">
+              <label class="choice-card"><input type="checkbox" name="goals" value="Marka bilinirliği"> Marka bilinirliği</label>
+              <label class="choice-card"><input type="checkbox" name="goals" value="Satışları artırma"> Satışları artırma</label>
+              <label class="choice-card"><input type="checkbox" name="goals" value="Yeni müşteri kazanma"> Yeni müşteri kazanma</label>
+              <label class="choice-card"><input type="checkbox" name="goals" value="Sosyal medyada büyüme"> Sosyal medyada büyüme</label>
+              <label class="choice-card"><input type="checkbox" name="goals" value="Rakipleri analiz etme"> Rakipleri analiz etme</label>
+              <label class="choice-card"><input type="checkbox" name="goals" value="Dijital pazarlamaya başlama"> Dijital pazarlamaya başlama</label>
+            </div>
+          </section>
+          <section class="journey-step" data-step="4" aria-labelledby="step-title-5">
+            <h2 id="step-title-5">Pazarlama Bütçeniz</h2><p class="step-description">Bütçenizi henüz netleştirmediyseniz bunu belirtebilirsiniz.</p>
+            <div class="choice-grid two-col budget-grid">
+              <label class="choice-card"><input type="radio" name="budget" value="Henüz bilmiyorum" required> Henüz bilmiyorum</label>
+              <label class="choice-card"><input type="radio" name="budget" value="Bütçem yok" required> Bütçem yok</label>
+              <label class="choice-card"><input type="radio" name="budget" value="5.000 TL altı" required> 5.000 TL altı</label>
+              <label class="choice-card"><input type="radio" name="budget" value="5.000–20.000 TL" required> 5.000–20.000 TL</label>
+              <label class="choice-card"><input type="radio" name="budget" value="20.000–50.000 TL" required> 20.000–50.000 TL</label>
+              <label class="choice-card"><input type="radio" name="budget" value="50.000 TL üzeri" required> 50.000 TL üzeri</label>
+            </div>
+          </section>
+          <section class="journey-step" data-step="5" aria-labelledby="step-title-6">
+            <h2 id="step-title-6">Markanız Hazır</h2><p class="step-description">Yanıtlarınıza göz atın. Düzenlemek için ilgili adımın yanındaki bağlantıyı kullanın.</p>
+            <dl class="summary-list" id="brand-summary"></dl>
+            <span class="prototype-badge">Bilgiler bu prototipte kalıcı olarak kaydedilmez.</span>
+          </section>
+          <p class="status-message" id="journey-status" role="status" aria-live="polite"></p>
+          <div class="journey-actions"><button class="back-action" id="step-back" type="button">← Geri</button><button class="primary-action next-action" id="step-next" type="button">İlerle <span aria-hidden="true">→</span></button><a class="primary-action next-action" id="step-finish" href="my-studio.html" hidden>Markamı Keşfet <span aria-hidden="true">→</span></a></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script><script src="project-storage.js"></script><script src="stage-02.js"></script>
+</body>
+</html>

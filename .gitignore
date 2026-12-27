@@ -1,0 +1,26 @@
+# Local QA captures and archived prototype material
+screenshots/
+archive/
+
+# Local machine/editor files and credentials
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+
+# Browser exports and private project backups
+personal-project-exports/
+*personal*.json
+*backup*.json
+
+# Only the reviewed public example data is allowed as JSON
+*.json
+!examples/
+examples/*
+!examples/green-form-project.public.json
+
+# Internal planning notes
+PROJECT_PLAN.md
+
+design-comparison.html
